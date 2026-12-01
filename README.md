@@ -104,34 +104,6 @@ THE-LAST-ROOM/
 6. Bổ sung UI, âm thanh và hệ thống gợi ý.
 7. Kiểm thử, tối ưu và chuẩn bị bản build.
 
-Mỗi module cần có tiêu chí hoàn thành và kết quả kiểm thử trước khi chuyển sang module tiếp theo.
-
-## Tiến độ
-
-- [ ] Xác minh cấu hình project Unity.
-- [ ] Chốt thiết bị VR và nền tảng build.
-- [ ] Thiết lập OpenXR và XR Interaction Toolkit.
-- [ ] Xây dựng scene và hệ thống tương tác cơ bản.
-- [ ] Hoàn thiện các khu vực và câu đố.
-- [ ] Kiểm thử trên thiết bị mục tiêu.
-- [ ] Tạo bản build.
-
-## Tài liệu
-
-- [Instructions.md](Instructions.md) — Quy tắc và quy trình làm việc cho AI.
-- [Memory.md](Memory.md) — Thông tin dự án và tiến độ.
-- [Project Overview](Docs/PROJECT_OVERVIEW.md) — Tổng quan dự án.
-- [Game Design](Docs/GAME_DESIGN.md) — Thiết kế gameplay.
-- [Architecture](Docs/ARCHITECTURE.md) — Kiến trúc hệ thống.
-- [Module Roadmap](Docs/MODULE_ROADMAP.md) — Kế hoạch phát triển.
-- [Testing](Docs/TESTING.md) — Kế hoạch kiểm thử.
-- [Build Guide](Docs/BUILD_GUIDE.md) — Hướng dẫn build.
-
-*Các liên kết trong Docs sẽ hoạt động sau khi tạo những file tương ứng.*
-
-## Đóng góp
-
-Nếu làm việc nhóm, hãy tạo branch riêng cho từng tính năng hoặc bản sửa lỗi. Mỗi thay đổi cần được kiểm tra trong Unity trước khi tạo Pull Request.
 
 ## Giấy phép
 
