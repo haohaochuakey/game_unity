@@ -1,0 +1,235 @@
+P		TRƯỜNG ĐẠI HỌC KINH DOANH VÀ CÔNG NGHỆ HÀ NỘI	0
+P		KHOA CÔNG NGHỆ THÔNG TIN	0
+P		ĐỒ ÁN PHẦN MỀM WEBSITE	0
+P		BÁO CÁO ĐỒ ÁN	0
+P		PHẦN MỀM QUẢN LÝ SINH VIÊN	0
+P			1
+P		Sinh viên:  PHẠM VĂN CHINH	0
+P		Mã sinh viên:  2924117781	0
+P		Lớp:  TH 29.20	0
+P		MỤC LỤC	0
+P		LỜI NÓI ĐẦU......................................................................................................................... 3	0
+P		CHƯƠNG 1. TỔNG QUAN VỀ CÔNG NGHỆ SỬ DỤNG........................................... 4	0
+P		1.1 Giới thiệu về ngôn ngữ Python............................................................................... 4	0
+P		1.2 Framework Flask và hệ quản trị cơ sở dữ liệu SQLite......................................... 4	0
+P		1.3 Ưu và nhược điểm của công nghệ sử dụng........................................................... 5	0
+P		1.4 Phần mềm quản lý sinh viên là gì?......................................................................... 5	0
+P		CHƯƠNG 2. THIẾT KẾ PHẦN MỀM QUẢN LÝ SINH VIÊN.................................. 7	0
+P		2.1 Giới thiệu hệ thống.................................................................................................... 7	0
+P		2.2 Phân tích chức năng phía Server............................................................................. 7	0
+P		2.3 Phân tích chức năng phía Client............................................................................. 9	0
+P		2.4 Thiết kế cơ sở dữ liệu và lưu đồ xử lý.................................................................. 10	0
+P		CHƯƠNG 3. CHƯƠNG TRÌNH PHẦN MỀM QUẢN LÝ SINH VIÊN.................. 14	0
+P		3.1 Một số đoạn code trong chương trình.................................................................. 14	0
+P		3.2 Giao diện chương trình........................................................................................... 17	0
+P		KẾT LUẬN........................................................................................................................... 24	0
+P		1. Kết luận chung............................................................................................................ 24	0
+P		2. Bản thân....................................................................................................................... 24	0
+P		3. Hướng phát triển......................................................................................................... 24	0
+P		TÀI LIỆU THAM KHẢO.................................................................................................. 25	0
+P	Heading1	LỜI NÓI ĐẦU	0
+P		Trong những năm gần đây, chuyển đổi số diễn ra mạnh mẽ trong mọi lĩnh vực, trong đó có giáo dục và đào tạo. Các trường đại học, cao đẳng phải quản lý một khối lượng lớn thông tin n	0
+P		Xuất phát từ thực tế đó, em lựa chọn thực hiện đồ án “Xây dựng phần mềm Quản lý sinh viên” dưới dạng ứng dụng web, sử dụng ngôn ngữ Python, framework Flask và cơ sở dữ liệu SQLite.	0
+P		Thông qua quá trình thực hiện, em có cơ hội vận dụng các kiến thức đã học về lập trình, cơ sở dữ liệu quan hệ, mô hình Client – Server và thiết kế giao diện web; đồng thời tìm hiểu	0
+P		Do thời gian thực hiện còn hạn chế và kinh nghiệm thực tế chưa nhiều, đồ án khó tránh khỏi những thiếu sót. Em rất mong nhận được sự góp ý và hướng dẫn của thầy cô để đề tài được h	0
+P		Em xin chân thành cảm ơn!	0
+P	Heading1	CHƯƠNG 1. TỔNG QUAN VỀ CÔNG NGHỆ SỬ DỤNG	0
+P	Heading2	1.1 Giới thiệu về ngôn ngữ Python	0
+P		Python là ngôn ngữ lập trình bậc cao, thông dịch và đa mục đích, do Guido van Rossum tạo ra và phát hành lần đầu vào năm 1991. Hiện nay Python được phát triển bởi cộng đồng dưới sự	0
+P		Python được thiết kế với triết lý mã nguồn phải dễ đọc: cú pháp ngắn gọn, sử dụng thụt lề để xác định khối lệnh thay vì dấu ngoặc nhọn. Ngôn ngữ này hỗ trợ nhiều phong cách lập trì	0
+P		•     Cú pháp đơn giản, gần với ngôn ngữ tự nhiên, dễ học và dễ bảo trì.	0
+P		•     Thư viện chuẩn phong phú, có sẵn nhiều module như sqlite3, csv, datetime, re, hmac, secrets được sử dụng ngay trong đồ án.	0
+P		•     Chạy được trên nhiều hệ điều hành như Windows, Linux và macOS.	0
+P		•     Quản lý bộ nhớ tự động, cộng đồng lớn và nhiều tài liệu học tập.	0
+P		Trong đồ án này, Python là ngôn ngữ chính để viết phần xử lý phía máy chủ (tệp app.py).	0
+P	Heading2	1.2 Framework Flask và hệ quản trị cơ sở dữ liệu SQLite	0
+P	Heading3	Framework Flask	0
+P		Flask là một web framework viết bằng Python do Armin Ronacher phát triển, xuất hiện năm 2010. Flask được xếp vào loại “micro-framework” vì phần lõi nhỏ gọn, được xây dựng trên hai 	0
+P		•     Routing: các decorator @app.route, @app.get, @app.post gắn đường dẫn URL với hàm xử lý.	0
+P		•     request: đọc dữ liệu người dùng gửi lên từ biểu mẫu thông qua request.form.	0
+P		•     Template Jinja2: render_template, vòng lặp, điều kiện, kế thừa giao diện từ base.html và tự động mã hóa ký tự đặc biệt của HTML (escape).	0
+P		•     session: lưu trạng thái đăng nhập của người dùng trong cookie đã được ký bằng khóa bí mật.	0
+P		•     flash: hiển thị thông báo thành công hoặc thông báo lỗi sau mỗi thao tác.	0
+P		•     before_request, errorhandler: kiểm tra đăng nhập, kiểm tra CSRF và xử lý lỗi tập trung.	0
+P		•     g và teardown_appcontext: tạo và đóng kết nối cơ sở dữ liệu theo từng yêu cầu.	0
+P	Heading3	Hệ quản trị cơ sở dữ liệu SQLite	0
+P		SQLite là thư viện cơ sở dữ liệu quan hệ nhúng, do D. Richard Hipp tạo ra năm 2000. Toàn bộ cơ sở dữ liệu nằm trong một tệp duy nhất, không cần cài đặt hay cấu hình máy chủ cơ sở d	0
+P	Heading2	1.3 Ưu và nhược điểm của công nghệ sử dụng	0
+P	Heading3	Ưu điểm	0
+P		•     Phát triển nhanh: Python và Flask cho phép viết ít mã nhưng vẫn đầy đủ chức năng.	0
+P		•     Nhẹ, dễ triển khai: SQLite không cần máy chủ cơ sở dữ liệu, việc sao lưu chỉ cần sao chép một tệp.	0
+P		•     Linh hoạt: Flask không áp đặt cấu trúc dự án, dễ mở rộng thêm chức năng.	0
+P		•     An toàn hơn khi truy vấn: câu lệnh SQL dùng tham số (dấu ?) giúp hạn chế tấn công SQL injection.	0
+P		•     Dễ học: có nhiều tài liệu chính thức và cộng đồng hỗ trợ lớn.	0
+P	Heading3	Nhược điểm	0
+P		•     Python là ngôn ngữ thông dịch nên tốc độ xử lý thường chậm hơn các ngôn ngữ biên dịch như C/C++ hoặc Java đối với các tác vụ nặng.	0
+P		•     SQLite chỉ cho một tiến trình ghi tại một thời điểm, không phù hợp với hệ thống có nhiều người dùng ghi dữ liệu đồng thời; khi mở rộng nên chuyển sang MySQL hoặc PostgreSQL.	0
+P		•     Flask không có sẵn phân quyền, xác thực hay chống CSRF, nhà phát triển phải tự xây dựng hoặc dùng thêm thư viện.	0
+P		•     Máy chủ phát triển đi kèm Flask không dùng cho môi trường thực tế, cần triển khai qua máy chủ chuyên dụng như Gunicorn hoặc Waitress.	0
+P		Tuy nhiên, với quy mô của một đồ án và hệ thống quản lý nhỏ, bộ công nghệ Python – Flask – SQLite là lựa chọn đơn giản, hiệu quả và dễ trình bày.	0
+P	Heading2	1.4 Phần mềm quản lý sinh viên là gì?	0
+P		Phần mềm quản lý sinh viên là ứng dụng giúp nhà trường lưu trữ, cập nhật và tra cứu thông tin liên quan đến sinh viên một cách tập trung. Các thông tin thường được quản lý gồm hồ s	0
+P		Phần mềm quản lý sinh viên có thể được triển khai dưới nhiều hình thức:	0
+P	Heading3	Phần mềm trên máy tính (Desktop)	0
+P		Chương trình được cài đặt trên từng máy tính của cán bộ quản lý. Hình thức này dễ xây dựng nhưng khó đồng bộ dữ liệu khi có nhiều máy cùng sử dụng và phải cài đặt lại khi cập nhật 	0
+P	Heading3	Ứng dụng web	0
+P		Chương trình chạy trên máy chủ, người dùng truy cập thông qua trình duyệt mà không cần cài đặt. Dữ liệu được lưu tập trung, việc cập nhật phiên bản chỉ cần thực hiện tại máy chủ. Đ	0
+P	Heading3	Hệ thống tích hợp của nhà trường	0
+P		Ở quy mô lớn, quản lý sinh viên là một phần của hệ thống thông tin tổng thể gồm cổng thông tin sinh viên, đăng ký học phần, quản lý học phí và kết nối với các hệ thống khác. Hệ thố	0
+P	Heading1	CHƯƠNG 2. THIẾT KẾ PHẦN MỀM QUẢN LÝ SINH VIÊN	0
+P	Heading2	2.1 Giới thiệu hệ thống	0
+P		Hệ thống được xây dựng theo mô hình Client – Server, trong đó:	0
+P		•     Server là ứng dụng Flask, đóng vai trò xử lý yêu cầu, kiểm tra dữ liệu, truy vấn cơ sở dữ liệu và trả về trang giao diện.	0
+P		•     Client là trình duyệt web của người dùng, dùng để hiển thị giao diện, nhập dữ liệu và gửi yêu cầu lên Server.	0
+P		Quy trình xử lý một yêu cầu của hệ thống như sau:	0
+P		•     Người dùng thao tác trên trình duyệt (mở trang, bấm nút, gửi biểu mẫu) và trình duyệt gửi yêu cầu HTTP (GET hoặc POST) đến Server.	0
+P		•     Flask kiểm tra người dùng đã đăng nhập chưa và với yêu cầu POST thì kiểm tra thêm mã CSRF.	0
+P		•     Hàm xử lý tương ứng kiểm tra tính hợp lệ của dữ liệu, thực hiện truy vấn trên cơ sở dữ liệu SQLite.	0
+P		•     Server trả về trang HTML được tạo từ template, hoặc chuyển hướng người dùng sang trang khác kèm thông báo.	0
+P		Mã nguồn được tổ chức thành các thành phần chính:	0
+P		•     app.py: toàn bộ các route, hàm kiểm tra dữ liệu và xử lý cơ sở dữ liệu (đóng vai trò điều khiển).	0
+P		•     templates/: các trang giao diện Jinja2, trong đó base.html là khung chung cho tất cả các trang (đóng vai trò giao diện).	0
+P		•     static/: tệp CSS dùng chung và hình ảnh logo.	0
+P		•     QL_SINHVIEN.db: tệp cơ sở dữ liệu SQLite (đóng vai trò dữ liệu).	0
+P		Mục tiêu của hệ thống là cho phép người quản lý thực hiện đầy đủ các thao tác thêm, sửa, xóa và tra cứu trên các danh mục, hồ sơ sinh viên và kết quả học tập.	0
+P	Heading2	2.2 Phân tích chức năng phía Server	0
+P	Heading3	Vai trò của Server	0
+P		Server là thành phần xử lý trung tâm của hệ thống, có nhiệm vụ:	0
+P		•     Tiếp nhận và định tuyến các yêu cầu từ trình duyệt.	0
+P		•     Xác thực người dùng và chặn truy cập khi chưa đăng nhập.	0
+P		•     Kiểm tra tính hợp lệ của dữ liệu trước khi ghi vào cơ sở dữ liệu.	0
+P		•     Truy xuất, thêm, sửa, xóa dữ liệu trong SQLite.	0
+P		•     Trả về giao diện và các thông báo cho người dùng.	0
+P	Heading3	Chức năng xác thực người dùng	0
+P		•     Đăng ký: tên đăng nhập tối đa 50 ký tự và không được trùng; mật khẩu tối thiểu 6 ký tự. Mật khẩu được băm bằng hàm generate_password_hash, hệ thống không lưu mật khẩu gốc.	0
+P		•     Đăng nhập: mật khẩu nhập vào được so sánh với bản băm bằng check_password_hash. Nếu đúng, tên người dùng được lưu vào session; nếu sai, hệ thống chỉ báo chung “Sai tên đăng n	0
+P		•     Chặn truy cập: hàm before_request chuyển người chưa đăng nhập về trang đăng nhập; chỉ các trang đăng nhập, đăng ký và tệp tĩnh được truy cập tự do.	0
+P		•     Đăng xuất: xóa toàn bộ session và quay về trang đăng nhập.	0
+P	Heading3	Chức năng quản lý danh mục	0
+P		Gồm bốn danh mục: ngành học, khóa học, lớp học và môn học. Mỗi danh mục có đầy đủ thao tác xem danh sách, thêm mới, sửa và xóa. Các ràng buộc được áp dụng:	0
+P		•     Mã của mỗi đối tượng không được trùng.	0
+P		•     Lớp học phải thuộc một ngành và một khóa đã tồn tại.	0
+P		•     Không xóa được dữ liệu đang được bảng khác tham chiếu (ví dụ xóa lớp khi vẫn còn sinh viên thuộc lớp đó); hệ thống hiển thị thông báo thay vì báo lỗi hệ thống.	0
+P	Heading3	Chức năng quản lý hồ sơ sinh viên	0
+P		•     Hiển thị danh sách sinh viên theo mã sinh viên.	0
+P		•     Thêm, sửa, xóa sinh viên; ngành và lớp được chọn từ danh sách có sẵn, không nhập tay.	0
+P		•     Xuất danh sách sinh viên (mã sinh viên, họ đệm, tên, lớp) ra tệp CSV mã hóa UTF-8 có BOM để Excel hiển thị đúng tiếng Việt.	0
+P	Heading3	Chức năng quản lý kết quả học tập	0
+P		•     Thêm điểm cho một sinh viên ở một môn học; mỗi cặp (sinh viên, môn học) chỉ có một kết quả.	0
+P		•     Sửa điểm và xóa kết quả.	0
+P		•     Danh sách kết quả hiển thị kèm họ tên sinh viên và tên môn học.	0
+P	Heading3	Kiểm tra dữ liệu đầu vào	0
+P		Mọi dữ liệu người dùng gửi lên đều được Server kiểm tra lại, không chỉ dựa vào các thuộc tính kiểm tra của HTML ở trình duyệt. Khi dữ liệu không hợp lệ, hệ thống hiển thị thông báo	0
+TBL		9 rows :: Trường dữ liệu | Quy tắc kiểm tra	0
+P	Heading3	Các biện pháp bảo mật	0
+P		•     Chống CSRF: mỗi biểu mẫu gửi bằng phương thức POST đều kèm mã csrf_token; Server so sánh với mã lưu trong session bằng hmac.compare_digest.	0
+P		•     Thao tác xóa dùng POST: tránh việc bị xóa dữ liệu chỉ bằng một đường dẫn liên kết.	0
+P		•     Truy vấn tham số hóa: toàn bộ giá trị người dùng được truyền qua dấu ?, hạn chế SQL injection.	0
+P		•     Tự động escape HTML của Jinja2, hạn chế tấn công chèn mã vào trang (XSS).	0
+P		•     Khóa bí mật của session lấy từ biến môi trường SECRET_KEY; chế độ debug chỉ bật khi đặt FLASK_DEBUG=1.	0
+P		•     Chặn CSV injection: các ô bắt đầu bằng ký tự =, +, -, @ được thêm dấu nháy đơn khi xuất tệp để Excel không hiểu là công thức.	0
+P	Heading2	2.3 Phân tích chức năng phía Client	0
+P	Heading3	Vai trò của Client	0
+P		Client là trình duyệt web, có nhiệm vụ hiển thị giao diện, thu thập dữ liệu người dùng nhập vào và gửi lên Server. Các trang giao diện của hệ thống gồm:	0
+TBL		8 rows :: Trang | Chức năng	0
+P	Heading3	Đặc điểm của giao diện	0
+P		•     Tất cả các trang kế thừa từ base.html, dùng chung tệp style.css và vùng hiển thị thông báo nên giao diện đồng nhất và dễ bảo trì.	0
+P		•     Ngành, lớp, khóa, sinh viên và môn học được chọn từ danh sách thả xuống, tránh nhập sai mã.	0
+P		•     Sử dụng các thuộc tính của HTML như required, min, max, type="number", type="date" để hỗ trợ nhập liệu.	0
+P		•     Có hộp thoại xác nhận trước khi xóa.	0
+P		•     Thông báo thành công hiển thị màu xanh, thông báo lỗi hiển thị màu đỏ.	0
+P	Heading2	2.4 Thiết kế cơ sở dữ liệu và lưu đồ xử lý	0
+P		Cơ sở dữ liệu gồm 7 bảng, được liệt kê trong bảng dưới đây:	0
+TBL		8 rows :: Bảng | Các cột | Mô tả và quan hệ	0
+P		Các quan hệ chính giữa các bảng: một ngành có nhiều lớp, một khóa có nhiều lớp, một lớp có nhiều sinh viên, một sinh viên có điểm của nhiều môn học và một môn học có điểm của nhiều	0
+P			1
+P		Hình 2.1: Sơ đồ quan hệ giữa các bảng trong cơ sở dữ liệu	0
+P		Lưu đồ đăng nhập: bắt đầu → người dùng nhập tên đăng nhập, mật khẩu và gửi biểu mẫu → Server kiểm tra mã CSRF → truy vấn tài khoản trong bảng Login → so sánh mật khẩu với bản băm →	0
+P			1
+P		Hình 2.2: Lưu đồ xử lý đăng nhập	0
+P		Lưu đồ thêm sinh viên: bắt đầu → người dùng điền biểu mẫu và gửi → Server kiểm tra đăng nhập và mã CSRF → kiểm tra định dạng từng trường → kiểm tra mã sinh viên chưa tồn tại, ngành	0
+P			1
+P		Hình 2.3: Lưu đồ xử lý thêm sinh viên	0
+P	Heading1	CHƯƠNG 3. CHƯƠNG TRÌNH PHẦN MỀM QUẢN LÝ SINH VIÊN	0
+P	Heading2	3.1 Một số đoạn code trong chương trình	0
+P	Heading3	Kết nối cơ sở dữ liệu	0
+P		Hàm get_db() tạo một kết nối SQLite riêng cho mỗi yêu cầu và lưu trong đối tượng g. Kết nối được cấu hình row_factory = sqlite3.Row để truy cập cột theo tên và bật PRAGMA foreign_k	0
+P			1
+P		Hình 3.1: Hàm get_db() và close_db() trong app.py	0
+P	Heading3	Kiểm soát đăng nhập và CSRF	0
+P		Hàm bao_ve() đăng ký bằng before_request chạy trước mọi yêu cầu: với yêu cầu POST, hàm so sánh mã csrf_token gửi lên với mã trong session; với các trang không thuộc danh sách công 	0
+P			1
+P		Hình 3.2: Hàm bao_ve() trong app.py	0
+P	Heading3	Thêm sinh viên và kiểm tra dữ liệu	0
+P		Hàm them_sv() lần lượt gọi các hàm kiểm tra như lay_ma(), lay_chuoi(), lay_ngay(), lay_gioitinh(), phai_ton_tai(), phai_chua_co(). Khi dữ liệu sai, các hàm này phát sinh ngoại lệ L	0
+P			1
+P		Hình 3.3: Hàm them_sv() và các hàm kiểm tra dữ liệu trong app.py	0
+P	Heading3	Kế thừa giao diện từ base.html	0
+P		Tệp base.html chứa phần khung chung gồm khai báo HTML, liên kết tệp CSS, vùng hiển thị thông báo và đoạn JavaScript xác nhận khi xóa. Các trang còn lại dùng {% extends "base.html" 	0
+P			1
+P		Hình 3.4: Tệp base.html và một trang kế thừa (Hososv.html)	0
+P	Heading3	Xuất danh sách sinh viên ra CSV	0
+P		Hàm xuat_csv() ghi danh sách sinh viên vào bộ nhớ, mã hóa UTF-8 có BOM để Excel hiển thị đúng tiếng Việt và trả về tệp tải xuống danh_sach_sv.csv. Hàm csv_an_toan() xử lý các ô có 	0
+P			1
+P		Hình 3.5: Hàm xuat_csv() và csv_an_toan() trong app.py	0
+P	Heading2	3.2 Giao diện chương trình	0
+P	Heading3	Giao diện đăng nhập và đăng ký	0
+P		Người dùng nhập tên đăng nhập và mật khẩu để vào hệ thống. Khi chưa có tài khoản, người dùng chọn nút Đăng ký để chuyển sang trang tạo tài khoản.	0
+P			1
+P		Hình 3.6: Giao diện đăng nhập	0
+P			1
+P		Hình 3.7: Giao diện đăng ký tài khoản	0
+P	Heading3	Giao diện trang chính	0
+P		Trang chính hiển thị tên phần mềm và các nút chuyển đến chức năng: danh mục khóa học, lớp học, ngành học, môn học, hồ sơ sinh viên, kết quả học tập và thoát chương trình.	0
+P			1
+P		Hình 3.8: Giao diện trang chính	0
+P	Heading3	Giao diện quản lý hồ sơ sinh viên	0
+P		Phía trên là biểu mẫu thêm sinh viên với ngành và lớp chọn từ danh sách; phía dưới là bảng danh sách kèm nút Sửa, Xóa và nút xuất CSV.	0
+P			1
+P		Hình 3.9: Giao diện hồ sơ sinh viên	0
+P			1
+P		Hình 3.10: Giao diện sửa thông tin sinh viên	0
+P	Heading3	Giao diện các danh mục	0
+P		Bốn danh mục ngành học, khóa học, lớp học và môn học có bố cục giống nhau gồm biểu mẫu thêm mới và bảng danh sách.	0
+P			1
+P		Hình 3.11: Giao diện danh mục ngành học	0
+P			1
+P		Hình 3.12: Giao diện danh mục khóa học	0
+P			1
+P		Hình 3.13: Giao diện danh mục lớp học	0
+P			1
+P		Hình 3.14: Giao diện danh mục môn học	0
+P	Heading3	Giao diện kết quả học tập	0
+P		Người dùng chọn sinh viên, môn học và nhập điểm từ 0 đến 10; bảng bên dưới hiển thị danh sách kết quả kèm họ tên sinh viên và tên môn học.	0
+P			1
+P		Hình 3.15: Giao diện kết quả học tập	0
+P	Heading3	Thông báo khi nhập sai dữ liệu	0
+P		Khi dữ liệu không hợp lệ (ví dụ điểm lớn hơn 10, mã sinh viên bị trùng), hệ thống hiển thị thông báo lỗi màu đỏ và giữ lại nội dung đã nhập.	0
+P			1
+P		Hình 3.16: Thông báo lỗi khi nhập dữ liệu không hợp lệ	0
+P	Heading1	KẾT LUẬN	0
+P	Heading2	1. Kết luận chung	0
+P		Đồ án đã xây dựng được phần mềm quản lý sinh viên dạng ứng dụng web với các chức năng chính: đăng ký, đăng nhập; quản lý danh mục ngành, khóa, lớp, môn học; quản lý hồ sơ sinh viên	0
+P		•     Xây dựng ứng dụng web với Flask: định tuyến, xử lý biểu mẫu, template Jinja2 và kế thừa giao diện bằng base.html.	0
+P		•     Làm việc với cơ sở dữ liệu quan hệ: thiết kế bảng, khóa chính, khóa ngoại, viết các câu lệnh SQL thêm, sửa, xóa, truy vấn có nối bảng (JOIN).	0
+P		•     Xác thực người dùng: băm mật khẩu, quản lý phiên đăng nhập bằng session và chặn truy cập trái phép.	0
+P		•     Kiểm tra dữ liệu đầu vào ở phía Server: không tin tưởng hoàn toàn vào dữ liệu từ trình duyệt.	0
+P		•     Bảo mật ứng dụng web cơ bản: chống CSRF, truy vấn tham số hóa, escape HTML, thao tác xóa bằng POST.	0
+P		•     Xử lý lỗi tập trung: dùng errorhandler để hiển thị thông báo thân thiện thay vì trang lỗi của hệ thống.	0
+P	Heading2	2. Bản thân	0
+P		Thông qua đồ án, em đã có cơ hội tự tay xây dựng một sản phẩm hoàn chỉnh từ khâu thiết kế cơ sở dữ liệu đến giao diện và xử lý nghiệp vụ. Tuy chương trình chưa thực sự tối ưu nhưng	0
+P	Heading2	3. Hướng phát triển	0
+P		•     Bổ sung phân quyền theo vai trò: quản trị, giáo vụ, giảng viên, sinh viên; hạn chế việc ai cũng có thể đăng ký tài khoản quản lý.	0
+P		•     Thêm chức năng tìm kiếm, lọc và phân trang danh sách sinh viên.	0
+P		•     Tính điểm trung bình, xếp loại học lực và thống kê kết quả theo lớp, theo môn.	0
+P		•     Nhập, xuất dữ liệu bằng Excel đầy đủ hơn và chuyển cơ sở dữ liệu sang MySQL hoặc PostgreSQL khi quy mô sử dụng tăng.	0
+P		•     Cải thiện giao diện cho điện thoại, máy tính bảng và triển khai trên máy chủ thật (Gunicorn hoặc Waitress, kèm HTTPS).	0
+P	Heading1	TÀI LIỆU THAM KHẢO	0
+P		1.         Python Software Foundation, Python 3 Documentation. https://docs.python.org/3/	0
+P		2.         Pallets Projects, Flask Documentation. https://flask.palletsprojects.com/	0
+P		3.         Pallets Projects, Jinja Documentation. https://jinja.palletsprojects.com/	0
+P		4.         Pallets Projects, Werkzeug Documentation. https://werkzeug.palletsprojects.com/	0
+P		5.         SQLite Consortium, SQLite Documentation. https://www.sqlite.org/docs.html	0
+P		6.         Miguel Grinberg, Flask Web Development, O’Reilly Media.	0
+P		7.         OWASP, Cross-Site Request Forgery Prevention Cheat Sheet. https://cheatsheetseries.owasp.org/	0
+P		8.         MDN Web Docs, HTML forms guide. https://developer.mozilla.org/	0

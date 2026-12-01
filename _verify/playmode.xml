@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="4" result="Passed" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.6677434">
+  <test-suite type="TestSuite" id="1010" name="THE LAST ROOM" fullname="THE LAST ROOM" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.667743" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1006" name="TheLastRoom.Tests.PlayMode.dll" fullname="C:/Users/Chinh/Desktop/do_an_claude/Library/ScriptAssemblies/TheLastRoom.Tests.PlayMode.dll" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.659555" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="18000" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1007" name="TheLastRoom" fullname="TheLastRoom" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.659115" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1008" name="Tests" fullname="TheLastRoom.Tests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.658888" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="Phase1PlayModeTests" fullname="TheLastRoom.Tests.Phase1PlayModeTests" classname="TheLastRoom.Tests.Phase1PlayModeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:06Z" duration="6.657803" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1002" name="Boot_BuildsRoomPlayerAndUi" fullname="TheLastRoom.Tests.Phase1PlayModeTests.Boot_BuildsRoomPlayerAndUi" methodname="Boot_BuildsRoomPlayerAndUi" classname="TheLastRoom.Tests.Phase1PlayModeTests" runstate="Runnable" seed="1200564678" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:00Z" duration="0.382089" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[THE LAST ROOM: Phase 1 booted. Code 4712, 3 attempts.
+]]></output>
+            </test-case>
+            <test-case id="1003" name="CorrectCode_OpensDoor_AndExitEscapes" fullname="TheLastRoom.Tests.Phase1PlayModeTests.CorrectCode_OpensDoor_AndExitEscapes" methodname="CorrectCode_OpensDoor_AndExitEscapes" classname="TheLastRoom.Tests.Phase1PlayModeTests" runstate="Runnable" seed="201663311" result="Passed" start-time="2026-11-30 21:06:00Z" end-time="2026-11-30 21:06:02Z" duration="1.936886" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[THE LAST ROOM: Phase 1 booted. Code 4712, 3 attempts.
+THE LAST ROOM: escaped in 00:01 with 0 failed attempts.
+]]></output>
+            </test-case>
+            <test-case id="1005" name="RestartGame_RebuildsFreshSession" fullname="TheLastRoom.Tests.Phase1PlayModeTests.RestartGame_RebuildsFreshSession" methodname="RestartGame_RebuildsFreshSession" classname="TheLastRoom.Tests.Phase1PlayModeTests" runstate="Runnable" seed="598185261" result="Passed" start-time="2026-11-30 21:06:02Z" end-time="2026-11-30 21:06:02Z" duration="0.359305" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[THE LAST ROOM: Phase 1 booted. Code 4712, 3 attempts.
+THE LAST ROOM: Phase 1 booted. Code 4712, 3 attempts.
+]]></output>
+            </test-case>
+            <test-case id="1004" name="ThreeWrongCodes_TriggerLockdownAndLoseScreen" fullname="TheLastRoom.Tests.Phase1PlayModeTests.ThreeWrongCodes_TriggerLockdownAndLoseScreen" methodname="ThreeWrongCodes_TriggerLockdownAndLoseScreen" classname="TheLastRoom.Tests.Phase1PlayModeTests" runstate="Runnable" seed="233233048" result="Passed" start-time="2026-11-30 21:06:02Z" end-time="2026-11-30 21:06:06Z" duration="3.967761" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[THE LAST ROOM: Phase 1 booted. Code 4712, 3 attempts.
+THE LAST ROOM: lockdown after 3 failed attempts.
+Saving results to: C:/Users/Chinh/Desktop/do_an_claude/_verify/playmode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="21" result="Passed" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.0566896">
+  <test-suite type="TestSuite" id="1000" name="THE LAST ROOM" fullname="THE LAST ROOM" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.056690" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1025" name="TheLastRoom.Tests.EditMode.dll" fullname="C:/Users/Chinh/Desktop/do_an_claude/Library/ScriptAssemblies/TheLastRoom.Tests.EditMode.dll" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.046677" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="9864" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1026" name="TheLastRoom" fullname="TheLastRoom" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.046267" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1027" name="Tests" fullname="TheLastRoom.Tests" runstate="Runnable" testcasecount="21" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.046103" total="21" passed="21" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1022" name="GameRulesTests" fullname="TheLastRoom.Tests.GameRulesTests" classname="TheLastRoom.Tests.GameRulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.030889" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1024" name="FormatTime_ClampsNegativeValues" fullname="TheLastRoom.Tests.GameRulesTests.FormatTime_ClampsNegativeValues" methodname="FormatTime_ClampsNegativeValues" classname="TheLastRoom.Tests.GameRulesTests" runstate="Runnable" seed="961781415" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.017016" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="FormatTime_UsesMinutesAndSeconds" fullname="TheLastRoom.Tests.GameRulesTests.FormatTime_UsesMinutesAndSeconds" methodname="FormatTime_UsesMinutesAndSeconds" classname="TheLastRoom.Tests.GameRulesTests" runstate="Runnable" seed="1639069447" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000383" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1001" name="GameSessionTests" fullname="TheLastRoom.Tests.GameSessionTests" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.010740" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="CodeAfterUnlock_DoesNotConsumeAttempts" fullname="TheLastRoom.Tests.GameSessionTests.CodeAfterUnlock_DoesNotConsumeAttempts" methodname="CodeAfterUnlock_DoesNotConsumeAttempts" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="1283865931" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.002329" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1013" name="Constructor_RejectsMissingCodeAndZeroAttempts" fullname="TheLastRoom.Tests.GameSessionTests.Constructor_RejectsMissingCodeAndZeroAttempts" methodname="Constructor_RejectsMissingCodeAndZeroAttempts" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="1961221203" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.002941" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="CorrectCode_UnlocksDoorWithoutEndingRun" fullname="TheLastRoom.Tests.GameSessionTests.CorrectCode_UnlocksDoorWithoutEndingRun" methodname="CorrectCode_UnlocksDoorWithoutEndingRun" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="926611548" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000469" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="CorrectCodeAfterLockdown_IsRejected" fullname="TheLastRoom.Tests.GameSessionTests.CorrectCodeAfterLockdown_IsRejected" methodname="CorrectCodeAfterLockdown_IsRejected" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="1864790761" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000357" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="IncompleteCode_DoesNotConsumeAttempt" fullname="TheLastRoom.Tests.GameSessionTests.IncompleteCode_DoesNotConsumeAttempt" methodname="IncompleteCode_DoesNotConsumeAttempt" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="842384348" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000231" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="MarkEscaped_CannotHappenTwice" fullname="TheLastRoom.Tests.GameSessionTests.MarkEscaped_CannotHappenTwice" methodname="MarkEscaped_CannotHappenTwice" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="970026748" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000178" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="MarkEscaped_RequiresUnlockedDoor" fullname="TheLastRoom.Tests.GameSessionTests.MarkEscaped_RequiresUnlockedDoor" methodname="MarkEscaped_RequiresUnlockedDoor" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="442137716" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000202" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="NewSession_StartsPlayingWithFullAttempts" fullname="TheLastRoom.Tests.GameSessionTests.NewSession_StartsPlayingWithFullAttempts" methodname="NewSession_StartsPlayingWithFullAttempts" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="228131980" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000676" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="ThirdWrongCode_LocksRoomDown" fullname="TheLastRoom.Tests.GameSessionTests.ThirdWrongCode_LocksRoomDown" methodname="ThirdWrongCode_LocksRoomDown" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="944862959" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000241" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="Tick_IgnoresNegativeDelta" fullname="TheLastRoom.Tests.GameSessionTests.Tick_IgnoresNegativeDelta" methodname="Tick_IgnoresNegativeDelta" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="1195546410" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000202" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="Tick_OnlyCountsWhilePlaying" fullname="TheLastRoom.Tests.GameSessionTests.Tick_OnlyCountsWhilePlaying" methodname="Tick_OnlyCountsWhilePlaying" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="2110611915" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000790" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="WrongCode_ConsumesAttemptAndKeepsPlaying" fullname="TheLastRoom.Tests.GameSessionTests.WrongCode_ConsumesAttemptAndKeepsPlaying" methodname="WrongCode_ConsumesAttemptAndKeepsPlaying" classname="TheLastRoom.Tests.GameSessionTests" runstate="Runnable" seed="272504204" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000230" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1014" name="KeypadModelTests" fullname="TheLastRoom.Tests.KeypadModelTests" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.003164" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1018" name="Append_RejectsNonDigitsAndOutOfRangeInts" fullname="TheLastRoom.Tests.KeypadModelTests.Append_RejectsNonDigitsAndOutOfRangeInts" methodname="Append_RejectsNonDigitsAndOutOfRangeInts" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="1001076125" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000543" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="Append_StopsAtMaxDigits" fullname="TheLastRoom.Tests.KeypadModelTests.Append_StopsAtMaxDigits" methodname="Append_StopsAtMaxDigits" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="398683294" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000246" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="AppendDigit_FillsBuffer" fullname="TheLastRoom.Tests.KeypadModelTests.AppendDigit_FillsBuffer" methodname="AppendDigit_FillsBuffer" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="1719129558" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000180" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1020" name="Clear_EmptiesBuffer" fullname="TheLastRoom.Tests.KeypadModelTests.Clear_EmptiesBuffer" methodname="Clear_EmptiesBuffer" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="75819013" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000202" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="Constructor_RejectsZeroDigits" fullname="TheLastRoom.Tests.KeypadModelTests.Constructor_RejectsZeroDigits" methodname="Constructor_RejectsZeroDigits" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="232331079" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000366" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="Delete_RemovesLastDigitOnly" fullname="TheLastRoom.Tests.KeypadModelTests.Delete_RemovesLastDigitOnly" methodname="Delete_RemovesLastDigitOnly" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="604935813" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000243" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="StartsEmpty" fullname="TheLastRoom.Tests.KeypadModelTests.StartsEmpty" methodname="StartsEmpty" classname="TheLastRoom.Tests.KeypadModelTests" runstate="Runnable" seed="74349983" result="Passed" start-time="2026-11-30 21:07:04Z" end-time="2026-11-30 21:07:04Z" duration="0.000165" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: C:/Users/Chinh/Desktop/do_an_claude/_verify/editmode.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
